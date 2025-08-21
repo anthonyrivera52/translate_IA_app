@@ -255,7 +255,8 @@ export function PaymentModule({ onBack }: PaymentModuleProps) {
             <div className="grid grid-cols-3 gap-3">
               <Button
                 variant={selectedPaymentMethod === "card" ? "default" : "outline"}
-                className="h-12 flex items-center gap-2"
+                size="mobile"
+                className="flex items-center gap-2"
                 onClick={() => setSelectedPaymentMethod("card")}
               >
                 <CreditCard className="h-4 w-4" />
@@ -263,7 +264,8 @@ export function PaymentModule({ onBack }: PaymentModuleProps) {
               </Button>
               <Button
                 variant={selectedPaymentMethod === "paypal" ? "default" : "outline"}
-                className="h-12 flex items-center gap-2"
+                size="mobile"
+                className="flex items-center gap-2"
                 onClick={() => setSelectedPaymentMethod("paypal")}
               >
                 <Smartphone className="h-4 w-4" />
@@ -271,7 +273,8 @@ export function PaymentModule({ onBack }: PaymentModuleProps) {
               </Button>
               <Button
                 variant={selectedPaymentMethod === "apple" ? "default" : "outline"}
-                className="h-12 flex items-center gap-2"
+                size="mobile"
+                className="flex items-center gap-2"
                 onClick={() => setSelectedPaymentMethod("apple")}
               >
                 <Apple className="h-4 w-4" />
@@ -380,7 +383,7 @@ export function PaymentModule({ onBack }: PaymentModuleProps) {
 
         {/* Action Buttons */}
         <div className="space-y-3">
-          <Button className="w-full h-12 text-base font-medium" onClick={handlePayment} disabled={isProcessing}>
+          <Button size="mobile-lg" className="w-full" onClick={handlePayment} disabled={isProcessing}>
             {isProcessing ? (
               <div className="flex items-center gap-2">
                 <div className="animate-spin rounded-full h-4 w-4 border-b-2 border-white"></div>
@@ -393,7 +396,7 @@ export function PaymentModule({ onBack }: PaymentModuleProps) {
               </div>
             )}
           </Button>
-          <Button variant="outline" className="w-full bg-transparent" onClick={onBack}>
+          <Button variant="outline" size="mobile" className="w-full bg-transparent" onClick={onBack}>
             Volver al dashboard
           </Button>
         </div>

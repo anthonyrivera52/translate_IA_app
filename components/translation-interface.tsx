@@ -437,9 +437,9 @@ export function TranslationInterface({ mode, onBack }: TranslationInterfaceProps
                 )}
 
                 <Button
-                  size="lg"
+                  size="mobile-record"
                   onClick={isRecording ? stopRecording : startRecording}
-                  className={`w-20 h-20 rounded-full ${
+                  className={`rounded-full ${
                     isRecording
                       ? "bg-red-500 hover:bg-red-600 text-white"
                       : mode === "airpods"
